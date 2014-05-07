@@ -4,3 +4,5 @@
 secrets.sls
 *.sw[po]
 
+config.bat
+node_modules
